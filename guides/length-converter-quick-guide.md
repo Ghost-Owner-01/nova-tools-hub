@@ -1,6 +1,6 @@
-## Length Unit Converter — free online guide
+## Length Unit Converter — Free Online Tool — free online guide
 
-**Live tool:** [Length Unit Converter](https://ghost-owner-01.github.io/nova-tools-hub/tools/length-converter-quick.html)
+**Live tool:** [Length Unit Converter — Free Online Tool](https://ghost-owner-01.github.io/nova-tools-hub/tools/length-converter-quick.html)
 
 ### What it does
 Convert km, meters, miles and feet instantly in your browser. Everything runs locally in your browser — no signup, no upload, no tracking of your input.
